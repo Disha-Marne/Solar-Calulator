@@ -1,0 +1,106 @@
+/* --- 1. Main Container: Blue Border and Layout --- */
+
+.navbar-container-final {
+    
+    /* Background is now white/transparent (default) */
+    background-color: transparent; 
+    
+    /* Center content horizontally */
+    display: flex;
+    
+    align-items: center; 
+    
+    /* Remove previous box styling */
+    box-shadow: none; 
+    border-radius: 0;
+    padding: 10px 20px; /* Add some overall padding */
+    /* In your Navbar CSS */
+    /* ... existing styles ... */
+    
+    /* CRUCIAL: Ensures the navbar doesn't push content below it */
+    margin-bottom: 0 !important; 
+    
+    /* Also ensure the padding isn't excessive */
+   
+    padding-bottom: 7px;
+}
+
+
+/* --- 2. Links List Styling --- */
+
+.navbar-links-final {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; 
+    align-items: center;
+}
+
+/* Styling for all anchor links (Text and Font) */
+.navbar-links-final a {
+    display: block;
+    padding: 10px 18px; 
+    text-decoration: none;
+    color: #4c4c44; 
+    font-size: 16px;
+    
+    /* Font: The image suggests a serif font, like 'Georgia' or 'Times New Roman' */
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    font-weight: 500; 
+    
+    /* Set transition for a smooth hover effect on the background color */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* * REVISED HOVER EFFECT: Background Box 
+ */
+.navbar-links-final a:hover {
+    /* Change the background color on hover */
+    background-color: #f0f0f0; /* A very light gray for a subtle box effect */
+    
+    /* Keep the original text color, or make it slightly darker if preferred */
+    color: #4c4c44; 
+    
+    /* Optional: Add a subtle border radius if you want softer corners on the hover box */
+    border-radius: 5px; 
+}
+
+/* --- 3. Contact Button Styling --- */
+
+.contact-button-final {
+    /* Green button color */
+    background-image: linear-gradient(to right, #7DAF18, #226804);
+    color: white !important; 
+    text-decoration: none;
+    display: flex;
+    align-items: center; 
+    
+    /* Padding to control button size */
+    padding: 10px 25px; 
+    font-weight: bold;
+    
+    /* Rounded corners on both sides */
+    border-radius: 20px; 
+    
+    /* Font matching the links */
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+    margin-left: 20px; /* Space between last link and button */
+}
+
+.contact-button-final:hover {
+    background-color: #458226; /* Darker hover effect */
+}
+
+/*logo*/
+.logo {
+    /* This pushes all other items in the flex container to the right */
+    margin-right: auto; 
+}
+
+/* Your existing rule for the image itself */
+.logo img {
+  width: 90px;
+  height: 70px;
+  object-fit: cover;
+}
